@@ -1,6 +1,6 @@
 # Structured Thinking
 
-v2.2 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.3 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** Three questions to answer before you open the model. Your answers become the brief, and the first one becomes your first sentence.
 
@@ -70,8 +70,10 @@ You only write the brief once. Your answers become the intent lines for [`cold-r
 
 **Storied** builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration.
 
-**Storied AI** runs the full method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
+**Storied AI** runs the full method inside Claude and ChatGPT, so you can reach for it in the flow of work. [storiedinc.com/storied-ai](https://www.storiedinc.com/storied-ai)
 
-Structured Thinking v2.2 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+**Sharing this?** Keep this line with it: Adapted from Anti-AI Slop by Michael Margolis, Storied. CC BY 4.0. github.com/storied-inc/anti-ai-slop
+
+Structured Thinking v2.3 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
