@@ -25,7 +25,7 @@ Keep these out of the fresh chat. They're what you judge the read against.
 Open a new chat with no project, no memory, and no history. Fill in the reader and paste the draft.
 
 ```
-Cold read. You are: [one line: their role and what they already know, for example "CFO at a 200-person software company. Knows our budget. Wasn't on any of the planning calls."]
+Cold read. You are: [one line: their name if the draft uses it, their role, and what they already know, for example "Marcus, CFO at a 200-person software company. Knows our budget. Wasn't on any of the planning calls."]
 
 You have only the message below. You weren't on any call and haven't seen any earlier email. You can't open links. Don't critique the writing and don't rewrite it.
 
@@ -59,6 +59,7 @@ Line the read up against your four lines.
 | WHY ME came back "unclear" | Add one line saying why it's in their inbox, and who asked for it if someone did |
 | MY MOVE is wrong, or "none" when you wanted action | Name the move and the date, plainly, near the top |
 | The likely reply is a question or a condition you don't want | The frame is wrong, not the facts. Change what the draft leads with and what it asks for |
+| The likely reply asks for proof you don't have | Your Believe It is thin. Go back to `structured-thinking.md` and get the evidence before you send |
 
 **One rule for every fix:** never add a line whose only job is to reassure. Reassurance makes the draft longer and the reader less sure.
 
