@@ -7,6 +7,7 @@
 - Added `cold-read.md`: a fresh chat reads only the draft and says back why it's in the reader's inbox, what's happening, what it means for them, and what they do next. You rule it against what you meant and fix the draft. The fresh chat never rewrites
 - The README leads with the three moments and points to Quiet Confidence for high-stakes notes
 - The text of `anti-ai-slop.md` is unchanged apart from its version line
+- Tested before release on six real pieces of writing, with cold reads run in both Claude and ChatGPT
 
 ## v1.2 · November 3, 2026
 
