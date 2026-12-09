@@ -46,7 +46,7 @@ To build the files from the repo instead, run `claude/build.sh` from a clone. It
 
 ## ChatGPT
 
-**The writing workspace.** Create a project, or a custom GPT if you'd rather share it. Upload all three files: `anti-ai-slop.md`, `structured-thinking.md`, and `cold-read.md`. Then paste this into its instructions:
+**The writing workspace.** Create a project, or a custom GPT if you'd rather share it. In a project, add all three files under the Sources tab: `anti-ai-slop.md`, `structured-thinking.md`, and `cold-read.md`. Then open the project's "..." menu, choose Project settings, and paste the text below into Instructions. In a custom GPT, the files go under Knowledge and the text under Instructions, both on the Configure tab.
 
 ```
 Three files are attached. Use each at its moment.
@@ -60,7 +60,7 @@ When a draft is ready to send, don't read it back to me yourself. Ask me for the
 
 The standard runs about 18,200 characters, more than any ChatGPT instructions box holds. That's why it goes in as a file, with a short instruction that points to it.
 
-**The cold read.** Open a Temporary Chat and choose the unpersonalized option before you send anything, so it uses no memory and no custom instructions. Paste the body read the writing workspace gave you, then open a second Temporary Chat for the subject read.
+**The cold read.** Open a Temporary Chat, at chatgpt.com/?temporary-chat=true if you can't find the toggle. Before you send anything, set the dropdown at the top right to Unpersonalized, so it uses no memory and no custom instructions. Paste the body read the writing workspace gave you, then open a second Temporary Chat for the subject read.
 
 If you run cold reads often, make a second custom GPT just for reading. Give it no files, turn off every capability, and paste this into its instructions:
 
