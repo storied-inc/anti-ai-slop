@@ -1,6 +1,6 @@
 # Cold Read
 
-v2.0 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.1 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** A test for whether a draft lands with a reader who has none of your context. A fresh chat reads only the page and tells you what it heard. Wherever that drifts from what you meant, the draft is assuming something the reader doesn't have.
 
@@ -77,6 +77,6 @@ Pick the least-briefed person the draft goes to, not the person who asked for it
 
 **Storied AI** runs the full method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Cold Read v2.0 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Cold Read v2.1 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

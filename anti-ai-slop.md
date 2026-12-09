@@ -1,12 +1,12 @@
 # Anti-AI Slop
 
-v2.0 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.1 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** A standing instruction file for AI writing tools. It names the patterns that make output read as machine-generated, and tells the model what to do instead of each.
 
 **When to load it.** Any time AI is drafting prose someone will read and judge. Newsletters, memos, positioning, decks, executive communication, investor updates.
 
-**How to load it.** Paste the whole file into Claude Projects, a custom GPT, or a system prompt, where it persists across a body of work. Paste it at the top of a thread when the writing matters and the thread is short-lived. Or give the model the raw file URL and tell it to hold these rules.
+**How to load it.** Load the whole file where it persists across a body of work: a Claude project's instructions, a ChatGPT project or custom GPT as an uploaded file, or a system prompt. Paste it at the top of a thread when the writing matters and the thread is short-lived. Or give the model the raw file URL and tell it to hold these rules. To install it as a skill alongside the kit's other two files, see [`INSTALL.md`](INSTALL.md).
 
 **Scope note.** Most people already catch the vocabulary and formula tells. The structural tells survive a normal edit, because the problem is the shape of the writing rather than the word choice. This file covers both.
 
@@ -206,6 +206,6 @@ Banned formulas, banned words, and phrases we never use get no allowance. One is
 
 **Storied AI** runs the method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v2.0 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.1 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
