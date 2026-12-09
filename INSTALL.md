@@ -18,11 +18,11 @@ Only the standard is always on. Structured thinking and the cold read run when t
 
 **Skills (Claude apps and claude.ai).** Download the three skill files from the [latest release](https://github.com/storied-inc/anti-ai-slop/releases/latest): `anti-ai-slop.zip`, `structured-thinking.zip`, and `cold-read.zip`.
 
-1. Turn on code execution and file creation under Settings, then Capabilities. On a Team or Enterprise plan, an owner turns on skills for the organization first
-2. Go to Customize, then Skills. Click the plus, choose Create skill, then Upload a skill, and upload one zip. Repeat for the other two
-3. Leave all three on
+1. In Claude, open Plugins, click Add, then Upload plugin
+2. Add all three zips at once and upload them. They show up under Your plugins, switched on
+3. If they don't appear, turn on code execution under Settings, then Capabilities. On a Team or Enterprise plan, an owner may need to allow skills for the organization first
 
-Claude reaches for each skill when your request matches it, and you can always ask by name: "run structured thinking on this," "cold read this before I send it." When the cold read runs, it hands you a filled-in prompt. Paste it into a new chat outside any project, in an incognito chat if you use memory, and bring the result back to the chat you're writing in.
+Claude reaches for each skill when your request matches it, and you can always ask by name: "run structured thinking on this," "cold read this before I send it." For the cold read, Claude starts a fresh reader on its own where it can. Where it can't, the skill hands you a filled-in prompt instead. Paste that into a new chat outside any project, in an incognito chat if you use memory, and bring the result back to the chat you're writing in.
 
 **A project instead of skills.** Paste the whole of `anti-ai-slop.md` into a Claude project's instructions. The standard then holds for every chat in that project, including its thinking rules, which the skill only applies while drafting. Run the other two files by hand, and keep the cold read outside the project.
 

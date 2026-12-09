@@ -8,6 +8,7 @@
 - ChatGPT instructions that keep the cold read out of the writing workspace and send it to an unpersonalized Temporary Chat or a separate reader GPT
 - `anti-ai-slop.md` now says the standard goes into ChatGPT as an uploaded file, since it's longer than any instructions box, and points to `INSTALL.md`
 - Tested before release in Claude Code: the cold read ran end to end on a sample renewal email, failed the first draft on its missing amount and date, and passed it after two reruns
+- Tested before release in the Claude app: all three skills uploaded in one step, and a plain "cold read this" request loaded the skill and handed the read to a fresh reader
 
 ## v2.0 · December 8, 2026
 
