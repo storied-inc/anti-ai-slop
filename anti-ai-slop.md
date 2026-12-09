@@ -1,6 +1,6 @@
 # Anti-AI Slop
 
-v2.1 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.2 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** A standing instruction file for AI writing tools. It names the patterns that make output read as machine-generated, and tells the model what to do instead of each.
 
@@ -26,7 +26,7 @@ The first three rules cover thinking as well as writing, on purpose. Flattery sh
 
 *Once per exchange, when I'm about to act on something, ask me one question: what's the one thing that would change your mind? Then help me go look for it.*
 
-*Run the banned formulas, banned words, and structural tells below against anything you draft for me. At the end of each draft, list the patterns you fixed in one line.*
+*Run the banned formulas, banned words, and structural tells below against anything you draft for me, and open every draft the way First Sentences and Subject Lines says. At the end of each draft, list the patterns you fixed in one line.*
 
 ## The Three Patterns
 
@@ -184,6 +184,16 @@ What the carve-out covers: vocabulary the slop list would otherwise flag as jarg
 
 What the carve-out does NOT touch: the structural traps above, the banned formulas, the banned words, and the em-dash convention all still bind, in every register. A capital audience is the fastest to spot manufactured profundity, so the structural discipline matters more there, not less. The carve-out is about vocabulary, not structure.
 
+## First Sentences and Subject Lines
+
+**Zoom out, then zoom in.** The first sentence says what this is about and why it's on the reader's desk now, in plain words. Every sentence after it gets more specific. A draft that opens on a metric, a date, or a status detail makes the reader work out the point alone, and the first sentence is the one every reader gets to.
+
+**Test:** read the first sentence with everything else covered, subject line included. Could the reader say what this is about and why they got it? If not, write that sentence and put it first.
+
+**Subject lines say what changed or what you need, short.** About 40 characters or fewer, one piece of news. "Pricing page needs one more week" works. Two failures sit on either side of it. "Pricing page: legal added a requirement, need your call by Thursday" crams the first sentence into the subject and leaves the body to open on a detail. "Website launch date and pricing page" is a label: it names the topic and hides the news, so the reader guesses, and often guesses that nothing changed.
+
+**Test:** count the characters, then cover the body and read the subject alone. Over about 40, or carrying a reason, a deadline, and an ask at once? Move the extra into the first sentence. Could the reader say what changed or what you need from it? If not, it's a label. Name the change.
+
 ## Formatting Conventions
 
 House preferences rather than universal law, but each is a reliable tell.
@@ -206,6 +216,6 @@ Banned formulas, banned words, and phrases we never use get no allowance. One is
 
 **Storied AI** runs the method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v2.1 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.2 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

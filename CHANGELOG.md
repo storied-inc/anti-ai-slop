@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.2 · December 9, 2026
+
+- Zoom out, then zoom in. See It in `structured-thinking.md` now asks what the draft is about and why it's on the reader's desk now, in one sentence, and that sentence opens the draft. The numbers move to Feel It. The v2.1 wording pointed See It at "the number," so drafts opened on a detail and left the reader to find the point
+- The brief folds "why it's in their inbox" into See It and asks for an email subject of about 40 characters that says what changed or what's needed. In testing, subjects that only named the topic led the reader to guess wrong
+- `cold-read.md` reads the body with the subject line hidden, and its first return line is what the reader got from the first sentence alone. In review, a well-framed subject had carried two drafts whose bodies never said what they were about, and the read passed them. Those two were wrong passes
+- The subject gets its own read: a second fresh chat sees only the subject and says what it expects
+- A pass now needs the first sentence to land. A reader who works out the point by the third paragraph is a fail
+- `anti-ai-slop.md` adds First Sentences and Subject Lines, and the standing instruction points to it
+- The Claude skills, the cold-reader agent, and `INSTALL.md` follow the two-read cold read
+- Tested before release in Claude: the five v2.0 test briefs rebuilt with the new See It, drafted, and read cold with subjects hidden. All five first sentences landed on the first read. Four drafts passed within two reruns. The CFO request stopped at the rerun limit, with the reader still asking for more evidence, which is a brief problem and not a draft problem. The new read also failed the two drafts the old one had passed. Not yet rerun in ChatGPT
+
 ## v2.1 · December 8, 2026
 
 - Added `INSTALL.md`: when each file runs, and how to set each one up in Claude, Claude Code, ChatGPT, or any other model

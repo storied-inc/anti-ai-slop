@@ -10,9 +10,9 @@ And slop doesn't only live in the draft. It starts earlier, when someone asks th
 
 | Moment | File | What it does |
 |---|---|---|
-| Before you prompt | [`structured-thinking.md`](structured-thinking.md) | Three questions: See It, Feel It, Believe It. Your answers become the brief, so the model builds on your thinking instead of the category average |
-| While it writes | [`anti-ai-slop.md`](anti-ai-slop.md) | The standard. A standing instruction, three patterns, banned formulas, banned words, seventeen structural tells, and the frequency rule |
-| Before it goes | [`cold-read.md`](cold-read.md) | A fresh chat reads only your draft and says back what it heard. Wherever that drifts from what you meant, you fix the draft |
+| Before you prompt | [`structured-thinking.md`](structured-thinking.md) | Three questions: See It, Feel It, Believe It. Your answers become the brief, so the model builds on your thinking instead of the category average. The first answer zooms out, and it becomes your first sentence |
+| While it writes | [`anti-ai-slop.md`](anti-ai-slop.md) | The standard. A standing instruction, three patterns, banned formulas, banned words, seventeen structural tells, rules for first sentences and subject lines, and the frequency rule |
+| Before it goes | [`cold-read.md`](cold-read.md) | A fresh chat reads only your draft, subject hidden, and says back what it heard, starting with the first sentence alone. Wherever that drifts from what you meant, you fix the draft |
 
 Each file is plain text. Paste it into your own chat, or install the kit in Claude or ChatGPT so each file runs at its moment: [`INSTALL.md`](INSTALL.md) has the steps. Either way, none of your writing goes anywhere but the model you already use.
 
@@ -68,6 +68,6 @@ Published in full because a standard only compounds when the other people drafti
 
 **Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v2.1 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.2 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
