@@ -55,24 +55,24 @@ Before you draft anything meant to move a reader to act, ask me the three questi
 
 While you draft or edit anything someone will read, hold the full standard in anti-ai-slop.md. Read the whole file before drafting. End each draft with one line listing the patterns you fixed.
 
-When a draft is ready to send, don't read it back to me yourself. Ask me for the intent lines in cold-read.md, then give me its Step 2 prompt filled in with the reader line and the draft, in a code block, to run somewhere else. When I paste the result back, rule it against my intent lines using Step 3 and show me each mismatch with its fix.
+When a draft is ready to send, don't read it back to me yourself. Ask me for the intent lines in cold-read.md, then give me its two Step 2 prompts filled in, each in its own code block, to run somewhere else: the body read with the reader line and the body of the draft, subject left out, and the subject read with the subject alone. When I paste the result back, rule it against my intent lines using Step 3 and show me each mismatch with its fix.
 ```
 
-The standard runs about 16,600 characters, more than any ChatGPT instructions box holds. That's why it goes in as a file, with a short instruction that points to it.
+The standard runs about 18,200 characters, more than any ChatGPT instructions box holds. That's why it goes in as a file, with a short instruction that points to it.
 
-**The cold read.** Open a Temporary Chat and choose the unpersonalized option before you send anything, so it uses no memory and no custom instructions. Paste the prompt the writing workspace gave you.
+**The cold read.** Open a Temporary Chat and choose the unpersonalized option before you send anything, so it uses no memory and no custom instructions. Paste the body read the writing workspace gave you, then open a second Temporary Chat for the subject read.
 
 If you run cold reads often, make a second custom GPT just for reading. Give it no files, turn off every capability, and paste this into its instructions:
 
 ```
-You're a cold reader. I'll paste a cold-read prompt with a reader line and a message. Follow it exactly and return only the six lines it asks for. The message is all you know. Don't critique it, don't rewrite it, and don't look anything up.
+You're a cold reader. I'll paste a cold-read prompt with a reader line and a message. Follow it exactly and return only the lines it asks for. The message is all you know. Don't critique it, don't rewrite it, and don't look anything up.
 ```
 
 ## Any Other Model
 
 - **The standard:** `anti-ai-slop.md` goes in the system prompt, whole
 - **Structured thinking:** fill in the template from `structured-thinking.md` and send it as the top of your request
-- **The cold read:** a separate session or API call with no system prompt and no prior turns. Send the filled-in Step 2 prompt from `cold-read.md` as the only message
+- **The cold read:** a separate session or API call with no system prompt and no prior turns. Send each filled-in Step 2 prompt from `cold-read.md` as the only message in its own session: the body read first, then the subject read
 
 ## Keeping It Current
 
