@@ -1,6 +1,6 @@
 # Cold Read
 
-v2.2 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.3 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** A test for whether a draft lands with a reader who has none of your context. A fresh chat reads only the page and tells you what it heard, starting with what it got from the first sentence alone. Wherever that drifts from what you meant, the draft is assuming something the reader doesn't have.
 
@@ -95,8 +95,10 @@ Pick the least-briefed person the draft goes to, not the person who asked for it
 
 **Storied** builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration.
 
-**Storied AI** runs the full method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
+**Storied AI** runs the full method inside Claude and ChatGPT, so you can reach for it in the flow of work. [storiedinc.com/storied-ai](https://www.storiedinc.com/storied-ai)
 
-Cold Read v2.2 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+**Sharing this?** Keep this line with it: Adapted from Anti-AI Slop by Michael Margolis, Storied. CC BY 4.0. github.com/storied-inc/anti-ai-slop
+
+Cold Read v2.3 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

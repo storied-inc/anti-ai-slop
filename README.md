@@ -56,9 +56,15 @@ When the draft is a high-stakes note, like an investor update, a pushback, or a 
 
 ## Why This Exists
 
-Storied builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration. A brief, a standard, and a reader are the smallest useful pieces of that, and they're the pieces most people can install this afternoon.
+Storied builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration. A brief, a standard, and a reader are the smallest useful pieces of that, and they're the pieces most people can install this afternoon. The full method runs in [Storied AI](https://www.storiedinc.com/storied-ai).
 
 Published in full because a standard only compounds when the other people drafting alongside you are working from the same page, and the fastest way there is to hand someone the standard rather than the corrections.
+
+## Read, Use, Become
+
+- **Read:** [The Narrative](https://thenarrative.storiedinc.com), Michael Margolis's newsletter on narrative, AI, and the language companies run on
+- **Use:** [Storied AI](https://www.storiedinc.com/storied-ai) runs Storied's narrative method inside Claude and ChatGPT. In private beta
+- **Become:** [Certified Narrative Architect](https://www.storiedinc.com/maven), the path from storyteller to Narrative Architect
 
 ## License
 
@@ -66,8 +72,6 @@ Published in full because a standard only compounds when the other people drafti
 
 ---
 
-**Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
-
-Anti-AI Slop v2.2 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.3 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

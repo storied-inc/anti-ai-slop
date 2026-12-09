@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.3 · December 9, 2026
+
+- The README ends with Read, Use, Become: The Narrative, Storied AI, and Certified Narrative Architect. The same three lines close every Storied public repo
+- Each kit file carries the credit line to keep when you share it, so a copy pasted into another project still points back here
+- The Storied AI line in each file now links to its page and names ChatGPT as well as Claude
+
 ## v2.2 · December 9, 2026
 
 - Zoom out, then zoom in. See It in `structured-thinking.md` now asks what the draft is about and why it's on the reader's desk now, in one sentence, and that sentence opens the draft. The numbers move to Feel It. The v2.1 wording pointed See It at "the number," so drafts opened on a detail and left the reader to find the point
