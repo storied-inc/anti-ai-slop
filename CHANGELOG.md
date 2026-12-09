@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0 · December 8, 2026
+
+- The repo is now a three-file starter kit, one file for each moment where AI writing goes wrong
+- Added `structured-thinking.md`: See It, Feel It, Believe It as three questions answered before you prompt. The answers become the brief
+- Added `cold-read.md`: a fresh chat reads only the draft and says back why it's in the reader's inbox, what's happening, what it means for them, and what they do next. You rule it against what you meant and fix the draft. The fresh chat never rewrites
+- The README leads with the three moments and points to Quiet Confidence for high-stakes notes
+- The text of `anti-ai-slop.md` is unchanged apart from its version line
+
 ## v1.2 · November 3, 2026
 
 - Install instructions now agree: paste the whole file. The Standing Instruction section no longer says to paste that section alone

@@ -1,10 +1,36 @@
 # Anti-AI Slop
 
-A standing instruction file for AI writing tools. It names the patterns that make output read as machine-generated, and tells the model what to do instead of each one.
+A starter kit for AI writing tools. Three files for the three moments where AI writing goes wrong: before you prompt, while it writes, and before it goes. Each one runs in Claude, ChatGPT, or any model you already use.
 
-Most anti-AI-writing advice stops at vocabulary. Ban "delve," ban "tapestry," and the output still reads synthetic, because vocabulary is only the first layer. The tells that survive a normal edit are structural: the shape of the argument, the rhythm of the sentences, the fake symmetry of a three-part list. This file catches both layers, and spends most of its length on the structural one.
+Most anti-AI-writing advice stops at vocabulary. Ban "delve," ban "tapestry," and the output still reads synthetic, because vocabulary is only the first layer. The tells that survive a normal edit are structural: the shape of the argument, the rhythm of the sentences, the fake symmetry of a three-part list.
 
-## The three patterns
+And slop doesn't only live in the draft. It starts earlier, when someone asks the model to write a thought they haven't formed yet. It lands later, on a reader who has to finish the thinking the writer skipped. So the kit covers all three moments.
+
+## What's in Here
+
+| Moment | File | What it does |
+|---|---|---|
+| Before you prompt | [`structured-thinking.md`](structured-thinking.md) | Three questions: See It, Feel It, Believe It. Your answers become the brief, so the model builds on your thinking instead of the category average |
+| While it writes | [`anti-ai-slop.md`](anti-ai-slop.md) | The standard. A standing instruction, three patterns, banned formulas, banned words, seventeen structural tells, and the frequency rule |
+| Before it goes | [`cold-read.md`](cold-read.md) | A fresh chat reads only your draft and says back what it heard. Wherever that drifts from what you meant, you fix the draft |
+
+Each file is plain text you paste into your own chat. Nothing installs, and none of your writing goes anywhere but the model you already use.
+
+[`CHANGELOG.md`](CHANGELOG.md) records what changed in each version.
+
+## Three Files, on Purpose
+
+Stack enough rule sets on a model and they start to fight. Each file here runs at a different moment, and only one of them checks a finished draft. One brief, one standard, one reader.
+
+## Start Here
+
+1. Load [`anti-ai-slop.md`](anti-ai-slop.md) wherever your standards persist: Claude Projects, a custom GPT, or a system prompt. Read its Structural Tells section once. It takes ten minutes, and it's the part you can't unsee afterward
+2. Next time a draft has to move someone, answer the three questions in [`structured-thinking.md`](structured-thinking.md) before you open the model, and paste your answers in as the brief
+3. Before that draft goes, run [`cold-read.md`](cold-read.md) in a fresh chat with no history
+
+The standard tells the model to list the patterns it fixed in one line at the end of each draft, so you learn the tells rather than outsourcing them. The cold read never rewrites anything. It only reports what a reader with none of your context would take away, so every fix stays yours.
+
+## The Three Patterns
 
 Every version of AI slop is one of these, and they get more expensive in order.
 
@@ -16,24 +42,7 @@ The third one is the dangerous one. The first two look like bad writing. This on
 
 One signal covers all three, and it shows up in you rather than on the page. Relief. If a draft comes back and your shoulders drop, slow down. That feeling usually means the draft told you what you already thought.
 
-## What's in here
-
-| File | What it is |
-|---|---|
-| [`anti-ai-slop.md`](anti-ai-slop.md) | The standard. Standing instruction, the three patterns, banned formulas, banned words, phrases we never use, seventeen structural tells plus a power-lexicon carve-out, formatting conventions, and the frequency rule |
-| [`CHANGELOG.md`](CHANGELOG.md) | What changed in each version |
-
-One standard file, built to be pasted somewhere it persists.
-
-## Start here
-
-1. Open [`anti-ai-slop.md`](anti-ai-slop.md) and read the Structural Tells section. Ten minutes, and it's the part you can't unsee afterward
-2. Paste the whole file into Claude Projects, a Custom GPT, or a system prompt, wherever your standards persist across a body of work
-3. For a one-off where the writing matters, paste it at the top of the thread instead
-
-Then keep writing and let it catch things. The standing instruction at the top of the file tells the model to list the patterns it fixed in one line at the end of each draft, so you learn the tells rather than outsourcing them. Its first three rules cover how the model thinks with you, not only how it writes, and the file says how to drop them if you only want the writing rules.
-
-## The frequency rule
+## The Frequency Rule
 
 One instance of a structural tell can land. Two in the same piece is a yellow flag. Three or more is AI exhaust.
 
@@ -41,9 +50,13 @@ This matters more than a zero-tolerance reading would. Several of the structural
 
 Banned formulas, banned words, and phrases we never use are the exception. They're zero tolerance, and where a banned formula also appears as a structural tell, the ban wins.
 
-## Why this exists
+## For Notes That Go Up or Out
 
-Storied builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration. A standards file the model checks against is the smallest useful piece of that, and it's the piece most people can install this afternoon.
+When the draft is a high-stakes note, like an investor update, a pushback, or a proposal, the bigger risk is posture: hedging, over-explaining, asking permission for a position you already hold. [Quiet Confidence](https://github.com/storied-inc/quiet-confidence) is the register for that, published the same way.
+
+## Why This Exists
+
+Storied builds narrative operating systems: the language a company runs on, treated as infrastructure rather than decoration. A brief, a standard, and a reader are the smallest useful pieces of that, and they're the pieces most people can install this afternoon.
 
 Published in full because a standard only compounds when the other people drafting alongside you are working from the same page, and the fastest way there is to hand someone the standard rather than the corrections.
 
@@ -55,6 +68,6 @@ Published in full because a standard only compounds when the other people drafti
 
 **Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v1.2 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.0 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

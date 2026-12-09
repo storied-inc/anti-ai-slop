@@ -1,6 +1,6 @@
 # Anti-AI Slop
 
-v1.2 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.0 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** A standing instruction file for AI writing tools. It names the patterns that make output read as machine-generated, and tells the model what to do instead of each.
 
@@ -206,6 +206,6 @@ Banned formulas, banned words, and phrases we never use get no allowance. One is
 
 **Storied AI** runs the method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v1.2 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.0 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
