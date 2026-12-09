@@ -1,6 +1,6 @@
 # Structured Thinking
 
-v2.0 · Storied · [storiedinc.com](https://storiedinc.com)
+v2.1 · Storied · [storiedinc.com](https://storiedinc.com)
 
 **What this is.** Three questions to answer before you open the model. Your answers become the brief.
 
@@ -61,6 +61,6 @@ You only write the brief once. Your answers become the intent lines for [`cold-r
 
 **Storied AI** runs the full method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Structured Thinking v2.0 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Structured Thinking v2.1 © 2026 Get Storied, Inc. Licensed [CC BY 4.0](LICENSE). Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*

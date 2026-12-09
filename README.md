@@ -14,7 +14,7 @@ And slop doesn't only live in the draft. It starts earlier, when someone asks th
 | While it writes | [`anti-ai-slop.md`](anti-ai-slop.md) | The standard. A standing instruction, three patterns, banned formulas, banned words, seventeen structural tells, and the frequency rule |
 | Before it goes | [`cold-read.md`](cold-read.md) | A fresh chat reads only your draft and says back what it heard. Wherever that drifts from what you meant, you fix the draft |
 
-Each file is plain text you paste into your own chat. Nothing installs, and none of your writing goes anywhere but the model you already use.
+Each file is plain text. Paste it into your own chat, or install the kit in Claude or ChatGPT so each file runs at its moment: [`INSTALL.md`](INSTALL.md) has the steps. Either way, none of your writing goes anywhere but the model you already use.
 
 [`CHANGELOG.md`](CHANGELOG.md) records what changed in each version.
 
@@ -24,7 +24,7 @@ Stack enough rule sets on a model and they start to fight. Each file here runs a
 
 ## Start Here
 
-1. Load [`anti-ai-slop.md`](anti-ai-slop.md) wherever your standards persist: Claude Projects, a custom GPT, or a system prompt. Read its Structural Tells section once. It takes ten minutes, and it's the part you can't unsee afterward
+1. Install the kit with [`INSTALL.md`](INSTALL.md), or load [`anti-ai-slop.md`](anti-ai-slop.md) wherever your standards persist: a Claude project, a ChatGPT project, or a system prompt. Read its Structural Tells section once. It takes ten minutes, and it's the part you can't unsee afterward
 2. Next time a draft has to move someone, answer the three questions in [`structured-thinking.md`](structured-thinking.md) before you open the model, and paste your answers in as the brief
 3. Before that draft goes, run [`cold-read.md`](cold-read.md) in a fresh chat with no history
 
@@ -68,6 +68,6 @@ Published in full because a standard only compounds when the other people drafti
 
 **Storied AI** runs Storied's narrative method inside Claude, so you can reach for it in the flow of work. [storiedinc.com](https://storiedinc.com)
 
-Anti-AI Slop v2.0 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
+Anti-AI Slop v2.1 © 2026 Get Storied, Inc. Storied® is a registered mark and Storied AI™ a trademark of Get Storied, Inc. The license covers this text and grants no rights in the marks.
 
 *Michael Margolis · [Storied](https://storiedinc.com)*
